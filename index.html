@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة التغليف والشحن</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- PayPal SDK -->
+    <script src="https://www.paypal.com/sdk/js?client-id=YOUR_PAYPAL_CLIENT_ID&currency=SAR"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div>
+            <div class="loading-spinner"></div>
+            <div class="loading-text">جاري التحميل...</div>
+        </div>
+    </div>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h2><i class="fas fa-shipping-fast"></i> شركة الشحن المتقدمة</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                    <li><a href="#services" class="nav-link">خدماتنا</a></li>
+                    <li><a href="#about" class="nav-link">من نحن</a></li>
+                    <li><a href="#quote" class="nav-link">طلب عرض سعر</a></li>
+                    <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="particles-bg"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">خدمات الشحن والتغليف الاحترافية</h1>
+                <p class="hero-subtitle">نوفر لك أفضل حلول الشحن والتغليف لمنتجاتك مع ضمان الجودة والسرعة</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="10000">0</span>
+                        <span class="stat-label">عميل راضي</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50000">0</span>
+                        <span class="stat-label">شحنة مكتملة</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">سنة خبرة</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#quote" class="btn btn-primary">
+                        <i class="fas fa-calculator"></i>
+                        احصل على عرض سعر
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        تعرف على خدماتنا
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-icons">
+                <i class="fas fa-boxes icon-1"></i>
+                <i class="fas fa-truck icon-2"></i>
+                <i class="fas fa-shipping-fast icon-3"></i>
+                <i class="fas fa-warehouse icon-4"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>خدماتنا</h2>
+                <p>نقدم مجموعة شاملة من خدمات الشحن والتغليف</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>تغليف المنتجات</h3>
+                    <p>تغليف احترافي وآمن لجميع أنواع المنتجات باستخدام أفضل المواد</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>الشحن السريع</h3>
+                    <p>خدمات شحن سريعة وموثوقة لجميع أنحاء المملكة والعالم</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>التخزين</h3>
+                    <p>مستودعات حديثة ومؤمنة لتخزين منتجاتك بأمان تام</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>التأمين</h3>
+                    <p>تأمين شامل على جميع الشحنات لضمان سلامة منتجاتك</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>الشحن الدولي</h3>
+                    <p>خدمات شحن دولية إلى جميع دول العالم مع أفضل الأسعار</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>التتبع المباشر</h3>
+                    <p>نظام تتبع متطور لمراقبة شحنتك في كل لحظة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>من نحن</h2>
+                    <p>شركة رائدة في مجال الشحن والتغليف مع خبرة تزيد عن 15 عاماً في السوق. نحن نفخر بتقديم خدمات عالية الجودة لعملائنا الكرام.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>+10,000</h3>
+                            <p>عميل راضي</p>
+                        </div>
+                        <div class="stat">
+                            <h3>+50,000</h3>
+                            <p>شحنة مكتملة</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>سنة خبرة</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>دعم فني</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-industry"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section id="quote" class="quote-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>احصل على عرض سعر أو ادفع مقدماً</h2>
+                <p>املأ النموذج أدناه للحصول على عرض سعر أو ادفع مقدماً لخدماتنا</p>
+            </div>
+            
+            <!-- Payment Options Tabs -->
+            <div class="payment-tabs">
+                <button class="tab-btn active" data-tab="quote">طلب عرض سعر</button>
+                <button class="tab-btn" data-tab="payment">الدفع المباشر</button>
+            </div>
+            <div class="quote-form-container">
+                <!-- Quote Form Tab -->
+                <div id="quote-tab" class="tab-content active">
+                    <form id="quoteForm" class="quote-form" enctype="multipart/form-data">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="company">اسم الشركة</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="product_name">نوع المنتج</label>
+                            <input type="text" id="product_name" name="product_name">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="volume">الكمية المتوقعة</label>
+                        <select id="volume" name="volume">
+                            <option value="">اختر الكمية</option>
+                            <option value="أقل من 100 قطعة">أقل من 100 قطعة</option>
+                            <option value="100-500 قطعة">100-500 قطعة</option>
+                            <option value="500-1000 قطعة">500-1000 قطعة</option>
+                            <option value="1000-5000 قطعة">1000-5000 قطعة</option>
+                            <option value="أكثر من 5000 قطعة">أكثر من 5000 قطعة</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">تفاصيل إضافية</label>
+                        <textarea id="message" name="message" rows="4" placeholder="أخبرنا عن متطلباتك الخاصة..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="attachment">إرفاق ملف (اختياري)</label>
+                        <input type="file" id="attachment" name="attachment" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                        <small>الحد الأقصى: 10 ميجابايت</small>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">إرسال طلب العرض</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> جاري الإرسال...
+                        </span>
+                    </button>
+                    </form>
+                </div>
+
+                <!-- Payment Form Tab -->
+                <div id="payment-tab" class="tab-content">
+                    <div class="payment-form">
+                        <div class="service-selection">
+                            <h3>اختر الخدمة</h3>
+                            <div class="service-options">
+                                <div class="service-option" data-price="50" data-service="تغليف أساسي">
+                                    <input type="radio" id="basic-packaging" name="service" value="basic-packaging">
+                                    <label for="basic-packaging">
+                                        <div class="service-info">
+                                            <h4>تغليف أساسي</h4>
+                                            <p>تغليف عادي للمنتجات الصغيرة</p>
+                                            <span class="price">50 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="service-option" data-price="100" data-service="تغليف متقدم">
+                                    <input type="radio" id="advanced-packaging" name="service" value="advanced-packaging">
+                                    <label for="advanced-packaging">
+                                        <div class="service-info">
+                                            <h4>تغليف متقدم</h4>
+                                            <p>تغليف احترافي مع حماية إضافية</p>
+                                            <span class="price">100 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="service-option" data-price="200" data-service="شحن سريع">
+                                    <input type="radio" id="express-shipping" name="service" value="express-shipping">
+                                    <label for="express-shipping">
+                                        <div class="service-info">
+                                            <h4>شحن سريع</h4>
+                                            <p>توصيل خلال 24 ساعة</p>
+                                            <span class="price">200 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="service-option" data-price="300" data-service="شحن دولي">
+                                    <input type="radio" id="international-shipping" name="service" value="international-shipping">
+                                    <label for="international-shipping">
+                                        <div class="service-info">
+                                            <h4>شحن دولي</h4>
+                                            <p>شحن إلى جميع دول العالم</p>
+                                            <span class="price">300 ريال</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="payment-summary">
+                            <h3>ملخص الطلب</h3>
+                            <div class="summary-item">
+                                <span>الخدمة المختارة:</span>
+                                <span id="selected-service">لم يتم الاختيار</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span>المجموع:</span>
+                                <span id="total-amount">0 ريال</span>
+                            </div>
+                        </div>
+
+                        <div class="payment-methods">
+                            <h3>طريقة الدفع</h3>
+                            <div class="payment-options">
+                                <div class="payment-option">
+                                    <input type="radio" id="visa-card" name="payment-method" value="visa">
+                                    <label for="visa-card">
+                                        <i class="fab fa-cc-visa"></i>
+                                        <span>بطاقة فيزا</span>
+                                    </label>
+                                </div>
+                                <div class="payment-option">
+                                    <input type="radio" id="paypal" name="payment-method" value="paypal">
+                                    <label for="paypal">
+                                        <i class="fab fa-paypal"></i>
+                                        <span>PayPal</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Credit Card Form -->
+                        <div id="card-form" class="card-form" style="display: none;">
+                            <form id="paymentForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="card-name">اسم حامل البطاقة *</label>
+                                        <input type="text" id="card-name" name="cardName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="card-email">البريد الإلكتروني *</label>
+                                        <input type="email" id="card-email" name="cardEmail" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="card-number">رقم البطاقة *</label>
+                                    <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="expiry-date">تاريخ الانتهاء *</label>
+                                        <input type="text" id="expiry-date" name="expiryDate" placeholder="MM/YY" maxlength="5" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cvv">رمز الأمان *</label>
+                                        <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-pay">
+                                    <span class="btn-text">ادفع الآن</span>
+                                    <span class="btn-loading" style="display: none;">
+                                        <i class="fas fa-spinner fa-spin"></i> جاري المعالجة...
+                                    </span>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- PayPal Form -->
+                        <div id="paypal-form" class="paypal-form" style="display: none;">
+                            <form id="paypalForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="paypal-name">الاسم الكامل *</label>
+                                        <input type="text" id="paypal-name" name="paypalName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="paypal-email">البريد الإلكتروني *</label>
+                                        <input type="email" id="paypal-email" name="paypalEmail" required>
+                                    </div>
+                                </div>
+                                <div id="paypal-button-container"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>اتصل بنا</h2>
+                <p>نحن هنا لخدمتك على مدار الساعة</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>الهاتف</h3>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@shipping-company.com</p>
+                        <p>sales@shipping-company.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>العنوان</h3>
+                        <p>الرياض، المملكة العربية السعودية</p>
+                        <p>شارع الملك فهد، حي العليا</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>ساعات العمل</h3>
+                        <p>الأحد - الخميس: 8:00 ص - 6:00 م</p>
+                        <p>الجمعة - السبت: 9:00 ص - 3:00 م</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-shipping-fast"></i> شركة الشحن المتقدمة</h3>
+                    <p>شريكك الموثوق في عالم الشحن والتغليف</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="#services">تغليف المنتجات</a></li>
+                        <li><a href="#services">الشحن السريع</a></li>
+                        <li><a href="#services">التخزين</a></li>
+                        <li><a href="#services">الشحن الدولي</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط مهمة</h4>
+                    <ul>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#quote">طلب عرض سعر</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>معلومات الاتصال</h4>
+                    <p><i class="fas fa-envelope"></i> info@shipping-company.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-check-circle success-icon"></i>
+                <h3>تم إرسال طلبك بنجاح!</h3>
+                <p>شكراً لك، سنتواصل معك خلال 24 ساعة.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
